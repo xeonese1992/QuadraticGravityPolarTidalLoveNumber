@@ -1,0 +1,31 @@
+{
+  "p": "1",
+  "alpha": "0.5",
+  "numerics": {
+    "digits": 90,
+    "outer": "48",
+    "cutoff": 36,
+    "epsilon_background": "0.001",
+    "epsilon_tide": "0.0004",
+    "continuation_step": "0.005",
+    "horizon_order": 16,
+    "asymptotic_order": 28,
+    "integration_order": 22,
+    "fraction": "0.04",
+    "absolute_tolerance": "0.000002",
+    "relative_tolerance": "0.00001"
+  },
+  "background_seed": {
+    "radius": "40.0",
+    "delta": "0.3633018786279300967082111952175988891736354268112370663110223272558449814778087315927669741298197775"
+  },
+  "tidal_outer_radii": [
+    "28",
+    "36",
+    "40",
+    "44",
+    "48"
+  ],
+  "workdir": "archived_results/benchmark_runs/p1_07ifzny0",
+  "configuration_hash": "98f4b0991b95d33ff89e72cb6dc5067f2eb6bd1730b4cf39706e43dec2df3987"
+}

@@ -1,0 +1,19 @@
+{
+  "smallest_central_sigma_ratio": {
+    "alpha_over_rh2": "0.38473376423515",
+    "sigma_min_over_sigma_max": "0.0000051666331676492607592071444208168279607761572815865215305433723349"
+  },
+  "unique_alpha": 90,
+  "analytic_controls_on_grid": 90,
+  "numerical_lu_planned": 51,
+  "numerical_lu_previously_reported": 51,
+  "numerical_lu_selected": 51,
+  "adjacent_pairs_within_0p001": 7,
+  "interrupted": false,
+  "worker_failures": {},
+  "points_with_k2_and_uncertainty": 51,
+  "points_converged": 51,
+  "points_with_central_spectrum": 51,
+  "mode_screen_flagged": [],
+  "cutoff_model_flagged": []
+}

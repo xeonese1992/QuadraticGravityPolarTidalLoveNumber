@@ -1,0 +1,20 @@
+{
+  "alpha": "0.58647968825346",
+  "p": "0.92333333333333611",
+  "workdir": "archived_results/results/run_532c6722cbc5c399/points/alpha_0p58647968825346",
+  "numerics": {
+    "digits": 90,
+    "outer": 40,
+    "cutoff": 36,
+    "epsilon_background": "0.001",
+    "epsilon_tide": "0.0004",
+    "continuation_step": "0.005",
+    "horizon_order": 16,
+    "asymptotic_order": 28,
+    "integration_order": 22,
+    "fraction": "0.04",
+    "absolute_tolerance": "0.000002",
+    "relative_tolerance": "0.00001"
+  },
+  "configuration_hash": "532c6722cbc5c399"
+}

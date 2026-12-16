@@ -1,0 +1,29 @@
+{
+  "action": "R - alpha*C^2; alpha=1/2; R=0 black-hole branch",
+  "mu": 1,
+  "horizon_radius": 1,
+  "G": 1,
+  "delta": "0.36330187862793009670821119521759888917363542681123620818280492682885820301771527",
+  "outer_radius": "40",
+  "finite_radius_mass": "0.27553505250362457886684950739919777011730058307943628137192266519554695052031040",
+  "mass_definition": "r*(1-B)/2 evaluated at the finite outer boundary; approaches ADM mass",
+  "A_infinity_estimate": "0.62168224383338956679215730905769281792390584735228289030310557731882115204015103",
+  "temperature_estimate": "0.11784249279651762742207747299605797924582039182842918663668578656173521171925364",
+  "horizon_Ricci_squared": "0.52795302005833300467170278735336021711631022825534321613600055766881699127690105",
+  "boundary_condition": "Z + (1+(1+M_R)/R)*U = 0; approximate decaying massive mode",
+  "maximum_equation_residuals": {
+    "R": "3.830E-77",
+    "metric_equation_relative_residual": "1.7839196331483233412295838303842537513529292855059454033537384165451552725924180E-37",
+    "radial_field_equation_residual": "9.0804784779513812871290679674008401654286533208525E-39"
+  },
+  "curvature_corrected_exponential_fit_14_to_22": 1.0007992611307117,
+  "fit_definition": "log(r**(1+M)*R^t_t) = constant - fitted_mu*r",
+  "mass_accuracy": "Use convergence across outer radii; digits in raw Decimal values are not accuracy claims.",
+  "working_decimal_digits": 80,
+  "Taylor_order": 30,
+  "horizon_series_order": 22,
+  "horizon_offset": ".001",
+  "boundary_residual": "1.335693791568212175805543306936714925451396402491687894387199411E-36",
+  "steps": 224,
+  "seconds": 10.532510042190552
+}

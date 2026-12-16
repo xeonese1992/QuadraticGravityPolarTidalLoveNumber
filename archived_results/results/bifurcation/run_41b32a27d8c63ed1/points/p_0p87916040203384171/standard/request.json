@@ -1,0 +1,20 @@
+{
+  "alpha": "0.646894958373637970682696020101516542950444378365324305322203588035056482431217180893567239537851341711857764114051189260",
+  "p": "0.8791604020338417",
+  "workdir": "archived_results/results/bifurcation/run_41b32a27d8c63ed1/points/p_0p87916040203384171/standard",
+  "numerics": {
+    "digits": 90,
+    "outer": 40,
+    "cutoff": 36,
+    "epsilon_background": "0.001",
+    "epsilon_tide": "0.0004",
+    "continuation_step": "0.005",
+    "horizon_order": 16,
+    "asymptotic_order": 28,
+    "integration_order": 22,
+    "fraction": "0.04",
+    "absolute_tolerance": "0.000002",
+    "relative_tolerance": "0.00001"
+  },
+  "configuration_hash": "41b32a27d8c63ed1"
+}

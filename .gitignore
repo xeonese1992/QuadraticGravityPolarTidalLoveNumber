@@ -1,0 +1,23 @@
+# Python and notebook state
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+installed_versions.json
+
+# Generated data and run state
+/results/
+/benchmark_runs/
+/p1_scan_validation/
+/mass_limit_fixed_p/
+/reproduction_runs/
+*.log
+*.tmp
+*.lock
+.running
+.DS_Store
+Thumbs.db
+
+# Runtime copy created when rechecking the archived baseline
+/validation/baseline/results/schwarzschild_asymptotic_operators.pkl

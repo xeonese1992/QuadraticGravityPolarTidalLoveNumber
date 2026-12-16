@@ -1,0 +1,112 @@
+{
+  "archived_source": "archived_results/results/run_532c6722cbc5c399",
+  "backend_hash": "5b06f867b8cf4f8c4293844730277499c115c289a95abd4613e11f3a1cd362ff",
+  "runner_sha256": "496995879ef19bc06418a0dd672f222ee02b2387ff6e3c0a0bb16b9f0c782345",
+  "config": {
+    "alpha_min": 0.0,
+    "alpha_max": 0.645,
+    "alpha_grid_points": 65,
+    "hairy_grid_points": 25,
+    "workers": 10,
+    "selected_branch_p_min": 0.88,
+    "selected_branch_p_max": 1.14,
+    "horizon_radius_km": null,
+    "conditional_gw_mass_lower_eV": 7e-12,
+    "numerics": {
+      "digits": 90,
+      "outer": 40,
+      "cutoff": 36,
+      "epsilon_background": "0.001",
+      "epsilon_tide": "0.0004",
+      "continuation_step": "0.005",
+      "horizon_order": 16,
+      "asymptotic_order": 28,
+      "integration_order": 22,
+      "fraction": "0.04",
+      "absolute_tolerance": "0.000002",
+      "relative_tolerance": "0.00001"
+    }
+  },
+  "counts": {
+    "unique_alpha": 90,
+    "analytic_controls_on_grid": 90,
+    "numerical_lu_planned": 51,
+    "numerical_lu_previously_reported": 51,
+    "numerical_lu_selected": 3,
+    "adjacent_pairs_within_0p001": 7
+  },
+  "methods": {
+    "coordinates": "rho=m2*r, p=m2*r_h, alpha_hat=1/(2*p^2), fixed physical r_h",
+    "radii": "Default tidal radii are 40,44,48 times max(1,p) in rho. The short background ends at 48 times max(1,p); both long backgrounds at 56 times max(1,p). An original scan with a larger outer cutoff moves all these radii outward.",
+    "reference": "Central k2=b/(2*p^5) from the longest tidal radius with joint refinement.",
+    "uncertainty": "Absolute empirical budget: sum of tidal-endpoint, background-endpoint, joint-refinement and matching-radius shifts. Tidal term uses the larger of the last raw shift and the two extrapolated tails when the signed difference ratio agrees within a factor of 3 with f(X)=X^(6-m2*M)*exp(-X). Otherwise use the full three-radius envelope and flag the cutoff model. This is a sensitivity estimate, not a rigorous bound.",
+    "convergence": "All shooting, background, matching and reconstruction checks pass. The last tidal shift is no larger than the preceding shift, the absolute budget is <= atol+rtol*abs(k2), and the matching-radius shift is <= 1e-15*(1+abs(k2)). The cutoff-model flag is reported independently.",
+    "homogeneous_matrix": "[H_regular, -O_response, -O_decay1, -O_decay2] in the solver's KI state at rho=6*p, with each column divided by its Euclidean norm. The applied tide and growing massive modes are excluded.",
+    "mode_screen": "sigma_min at the reference setting is compared with five times the largest observed Frobenius change in the unit-column matrix over refinements at rho=6*p (with a 1e-45 floor). This sampled numerical resolution screen cannot rule out zeros between samples, beyond the scan or in other perturbation sectors. A supplementary spectrum orthonormalizes the two three-column subspaces.",
+    "plot_controls": "Analytic Schwarzschild controls represent the forced massless Einstein result. No source-free massive-mode spectrum is inferred for those controls."
+  },
+  "jobs": [
+    {
+      "alpha_over_rh2": "0.5",
+      "grid_origin": "p=1_reference",
+      "archived_lu_status": "converged_empirical",
+      "archived_k2": "-0.183739127407828452692935048574959320398853871255755",
+      "archived_boundary_shift": "0.000000160296664988724700997377614224819946355823020000000000000000000000000000000000000000002721",
+      "archived_mass_over_rh": "0.27553505250362457886684950739919819809655393641080040914562123702276586062286570730529201",
+      "schwarzschild_control_k2": "0",
+      "id": "alpha_0p5",
+      "p": "1",
+      "archived_seed": {
+        "radius": "40.0",
+        "delta": "0.3633018786279300967082111952175988891736354268112369229361236443610529805383844652692072480580034906"
+      }
+    },
+    {
+      "alpha_over_rh2": "0.645",
+      "grid_origin": "uniform_alpha",
+      "archived_lu_status": "converged_empirical",
+      "archived_k2": "-0.000192411363486768365429727161833669373797268501652875289723955357431235791096949821831666689",
+      "archived_boundary_shift": "0.00000000302053468138603986616745883066133215269756123074331653467901170494630395682541971596746194",
+      "archived_mass_over_rh": "0.49236005099164424963623965724006761601818143388407595336121825313806461198552919877243355",
+      "schwarzschild_control_k2": "0",
+      "id": "alpha_0p645",
+      "p": "0.880450906325623815642222943254628905603311915410482606299273663859489536973235028053548655",
+      "archived_seed": {
+        "radius": "40.0",
+        "delta": "0.01175489742510877661838120970712005239209906581646040776707058599177111243130404944667258249311417460"
+      }
+    },
+    {
+      "alpha_over_rh2": "0.38473376423515",
+      "grid_origin": "uniform_p",
+      "archived_lu_status": "converged_empirical",
+      "archived_k2": "-1.03889903674326243457056438905608053544408327970157850569147084087972127295436126293915353",
+      "archived_boundary_shift": "0.000000271673182632473224777534279220861764507154974458304676183712333300297653686297537122312956",
+      "archived_mass_over_rh": "0.00655623965369785988528137959910365575614960560742490650933064000478079806339247471830364331",
+      "schwarzschild_control_k2": "0",
+      "id": "alpha_0p38473376423515",
+      "p": "1.13999999999999892840000000000151095599999999763283560000000389398543799999341137663890401",
+      "archived_seed": {
+        "radius": "45.5999999999999571360000000000604382399999999053134240000001557594175199997364550655561605",
+        "delta": "0.8333742372318374764014019686081908376212565228207550113874866901040689138755604130746937235151429535"
+      }
+    }
+  ],
+  "residual_limits": {
+    "background_and_original_equations": "1e-24",
+    "linear_matching": "1e-45",
+    "matching_radius_factor": "1e-15"
+  },
+  "python": "3.11.17 (main, Oct 13 2026, 16:45:47) [GCC 15.3.0]",
+  "packages": {
+    "mpmath": "1.3.0",
+    "sympy": "1.14.0",
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.2"
+  },
+  "stages": [
+    "short_background",
+    "long_background",
+    "joint_refinement"
+  ]
+}

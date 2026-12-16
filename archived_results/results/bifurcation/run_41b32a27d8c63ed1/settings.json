@@ -1,0 +1,42 @@
+{
+  "backend_hash": "5b06f867b8cf4f8c4293844730277499c115c289a95abd4613e11f3a1cd362ff",
+  "script_hash": "0462fc37b52045b684298d74ce9db47dd90585e694201d23050ac479886008f1",
+  "versions": {
+    "python": "3.11.17 (main, Oct 13 2026, 16:45:47) [GCC 15.3.0]",
+    "scipy": "1.17.1",
+    "mpmath": "1.3.0",
+    "numpy": "2.4.6",
+    "sympy": "1.14.0"
+  },
+  "profiles": {
+    "standard": {
+      "digits": 90,
+      "outer": 40,
+      "cutoff": 36,
+      "epsilon_background": "0.001",
+      "epsilon_tide": "0.0004",
+      "continuation_step": "0.005",
+      "horizon_order": 16,
+      "asymptotic_order": 28,
+      "integration_order": 22,
+      "fraction": "0.04",
+      "absolute_tolerance": "0.000002",
+      "relative_tolerance": "0.00001"
+    },
+    "refined": {
+      "digits": 110,
+      "outer": 46.0,
+      "cutoff": 42.0,
+      "epsilon_background": "0.0005",
+      "epsilon_tide": "0.0002",
+      "continuation_step": "0.005",
+      "horizon_order": 18,
+      "asymptotic_order": 32,
+      "integration_order": 24,
+      "fraction": "0.03",
+      "absolute_tolerance": "0.000002",
+      "relative_tolerance": "0.00001"
+    }
+  },
+  "hair_amplitude": "delta = p*B_prime(p)-1"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "tidal_max_step_2",
+  "factor": "tidal_max_step",
+  "settings": {
+    "digits": 90,
+    "outer": "56",
+    "cutoff": 36,
+    "epsilon_background": "0.001",
+    "epsilon_tide": "0.0004",
+    "continuation_step": "0.005",
+    "horizon_order": 16,
+    "asymptotic_order": 28,
+    "integration_order": 22,
+    "fraction": "0.04",
+    "absolute_tolerance": "0.000002",
+    "relative_tolerance": "0.00001",
+    "matching_radius": "6",
+    "tidal_max_step": "0.10",
+    "background_horizon_order": 22,
+    "background_taylor_order": 30,
+    "shooting_residual_tolerance": "1e-35"
+  },
+  "radii": [
+    "48"
+  ],
+  "shared_background": "archived_results/benchmark_runs/p1_uncertainty_hrzvtxtl/baseline",
+  "background_seed": {
+    "radius": "40.0",
+    "delta": "0.3633018786279300967082111952175988891736354268112370663110223272558449814778087315927669741298197775"
+  }
+}

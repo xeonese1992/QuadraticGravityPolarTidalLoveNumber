@@ -1,0 +1,31 @@
+{
+  "id": "joint_refinement",
+  "factor": "joint_refinement",
+  "settings": {
+    "digits": 100,
+    "outer": "56",
+    "cutoff": 36,
+    "epsilon_background": "0.0005",
+    "epsilon_tide": "0.0002",
+    "continuation_step": "0.005",
+    "horizon_order": 20,
+    "asymptotic_order": 32,
+    "integration_order": 26,
+    "fraction": "0.02",
+    "absolute_tolerance": "0.000002",
+    "relative_tolerance": "0.00001",
+    "matching_radius": "8",
+    "tidal_max_step": "0.10",
+    "background_horizon_order": 26,
+    "background_taylor_order": 38,
+    "shooting_residual_tolerance": "1e-60"
+  },
+  "radii": [
+    "48"
+  ],
+  "shared_background": null,
+  "background_seed": {
+    "radius": "40.0",
+    "delta": "0.3633018786279300967082111952175988891736354268112370663110223272558449814778087315927669741298197775"
+  }
+}

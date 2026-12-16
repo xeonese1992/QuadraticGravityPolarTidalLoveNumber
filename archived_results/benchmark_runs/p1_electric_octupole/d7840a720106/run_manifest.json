@@ -1,0 +1,29 @@
+{
+  "script_sha256": "fa66ff5592cff632bec82a934203d01adab132ddbaacdba545f415fa4f0a7053",
+  "settings": {
+    "digits": 90,
+    "epsilon": "0.0004",
+    "horizon_order": 16,
+    "asymptotic_order": 28,
+    "integration_order": 22,
+    "max_step": "0.20",
+    "horizon_step_fraction": "0.10",
+    "match_radius": "6"
+  },
+  "radii": [
+    "40",
+    "44",
+    "48",
+    "52"
+  ],
+  "background_outer_requested": "56",
+  "external_background_digests": null,
+  "endpoint_only": false,
+  "absolute_tolerance": "1e-7",
+  "relative_tolerance": "1e-5",
+  "background_code_sha256": "2d6d0cf93d06d3fb57c1e0548878998677869144a3d88dcd0debcbe21ce0534e",
+  "numerics_sha256": "e414d1f6e8a96a9614953430fceb21a307313e0e976caa8a46996cc0210e98c2",
+  "background_directory": "archived_results/benchmark_runs/p1_electric_octupole/d7840a720106",
+  "background_csv_sha256": "0d6c60c311f1a88d553c62562cb9ad5117b232a1fb49b4f296532f93bd77e56e",
+  "background_metadata_sha256": "269ceb958ccf3c368a6145367b6189a6b803219ffc775fe6c993458233736f25"
+}

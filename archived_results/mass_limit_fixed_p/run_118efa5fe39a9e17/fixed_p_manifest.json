@@ -1,0 +1,93 @@
+{
+  "jobs": [
+    {
+      "id": "mass_design_0p003",
+      "grid_origin": "fixed_p_near_endpoint",
+      "alpha_over_rh2": "0.383533536656994267405662798335957294589210457325695939978977639727025934583221210899628104",
+      "p": "1.14178236128571365",
+      "design_mass_over_rh": "0.003",
+      "archived_seed": {
+        "radius": "6",
+        "delta": "0.839748749918198026"
+      },
+      "archived_k2": ""
+    },
+    {
+      "id": "mass_design_0p0008",
+      "grid_origin": "fixed_p_near_endpoint",
+      "alpha_over_rh2": "0.382794452102298634253805131007198676879808782766708113828538818590353398639784212497368320",
+      "p": "1.14288408411187453440",
+      "design_mass_over_rh": "0.0008",
+      "archived_seed": {
+        "radius": "6",
+        "delta": "0.843714952092377209840"
+      },
+      "archived_k2": ""
+    },
+    {
+      "id": "mass_design_0p0002",
+      "grid_origin": "fixed_p_near_endpoint",
+      "alpha_over_rh2": "0.382593334282322941323057703652423220662487992513129109974790740133103272706551088157153546",
+      "p": "1.14318443455703763960",
+      "design_mass_over_rh": "0.0002",
+      "archived_seed": {
+        "radius": "6",
+        "delta": "0.844796213694964388560"
+      },
+      "archived_k2": ""
+    },
+    {
+      "id": "mass_design_0p00005",
+      "grid_origin": "fixed_p_near_endpoint",
+      "alpha_over_rh2": "0.382543084943859505510021601505847400618176927424156188506050072237603840617557271780690175",
+      "p": "1.14325951417231556311875",
+      "design_mass_over_rh": "0.00005",
+      "archived_seed": {
+        "radius": "6",
+        "delta": "0.845066500309964913227500"
+      },
+      "archived_k2": ""
+    },
+    {
+      "id": "mass_design_0p00001",
+      "grid_origin": "fixed_p_near_endpoint",
+      "alpha_over_rh2": "0.382529687153653917781957855217073460849616708071989533064980357164010573587742964596273536",
+      "p": "1.14327953486289263010495",
+      "design_mass_over_rh": "0.00001",
+      "archived_seed": {
+        "radius": "6",
+        "delta": "0.845138574796042354377820"
+      },
+      "archived_k2": ""
+    }
+  ],
+  "config": {
+    "alpha_min": 0.0,
+    "alpha_max": 0.645,
+    "alpha_grid_points": 65,
+    "hairy_grid_points": 25,
+    "workers": 6,
+    "selected_branch_p_min": 0.88,
+    "selected_branch_p_max": 1.14,
+    "horizon_radius_km": null,
+    "conditional_gw_mass_lower_eV": 7e-12,
+    "numerics": {
+      "digits": 90,
+      "outer": 40,
+      "cutoff": 36,
+      "epsilon_background": "0.001",
+      "epsilon_tide": "0.0004",
+      "continuation_step": "0.005",
+      "horizon_order": 16,
+      "asymptotic_order": 28,
+      "integration_order": 22,
+      "fraction": "0.04",
+      "absolute_tolerance": "0.000002",
+      "relative_tolerance": "0.00001"
+    }
+  },
+  "backend": "5b06f867b8cf4f8c4293844730277499c115c289a95abd4613e11f3a1cd362ff",
+  "validation_hash": "496995879ef19bc06418a0dd672f222ee02b2387ff6e3c0a0bb16b9f0c782345",
+  "source": "338f0b9fcbd7907be2a5250d1ac0f0406dfbeeecd4dfc9c4a0e471cf7587c9ca",
+  "python": "3.11.17 (main, Oct 13 2026, 16:45:47) [GCC 15.3.0]"
+}

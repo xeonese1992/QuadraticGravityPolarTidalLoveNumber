@@ -1,0 +1,25 @@
+{
+  "alpha_min": 0.0,
+  "alpha_max": 0.645,
+  "alpha_grid_points": 65,
+  "hairy_grid_points": 25,
+  "workers": 6,
+  "selected_branch_p_min": 0.88,
+  "selected_branch_p_max": 1.14,
+  "horizon_radius_km": null,
+  "conditional_gw_mass_lower_eV": 7e-12,
+  "numerics": {
+    "digits": 90,
+    "outer": 40,
+    "cutoff": 36,
+    "epsilon_background": "0.001",
+    "epsilon_tide": "0.0004",
+    "continuation_step": "0.005",
+    "horizon_order": 16,
+    "asymptotic_order": 28,
+    "integration_order": 22,
+    "fraction": "0.04",
+    "absolute_tolerance": "0.000002",
+    "relative_tolerance": "0.00001"
+  }
+}
